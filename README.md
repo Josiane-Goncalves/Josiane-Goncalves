@@ -54,8 +54,7 @@ const josy = {
 </tr>
 </table>
 
-Passei anos lidando com equipamentos médicos, protocolos e processos onde um erro custa caro. Hoje levo esse olhar para o software: entender o problema antes de escrever código, proteger a integridade dos dados e entregar algo que outra pessoa consiga manter.
-
+Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali que sistema bom é aquele em que a equipe confia sem pensar duas vezes, e é esse tipo de software que eu gosto de construir.
 ---
 
 ## 📡 Conecte-se
