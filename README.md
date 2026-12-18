@@ -45,7 +45,7 @@ const josy = {
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="./assets/avatar.jpg" width="260" alt="Josy em pixel art com notebook, estetoscópio e seu gato preto" />
+<img src="./assets/Gemini_Generated_Image_98e94a686f4c01ba.jpeg" width="260" alt="Josy em pixel art com notebook, estetoscópio e seu gato preto" />
 
 <br />
 
