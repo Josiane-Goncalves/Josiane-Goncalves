@@ -1,113 +1,117 @@
 <div align="center">
 
-<!-- Banner em SVG dinâmico. Não é uma imagem criada manualmente; é renderizado pelo próprio link. -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0f172a,50:0ea5e9,100:22c55e&text=Josiane%20Gon%C3%A7alves&fontColor=ffffff&fontSize=38&fontAlignY=35&desc=Desenvolvedora%20de%20Software%20%7C%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Node.js%20%E2%80%A2%20NestJS&descAlignY=58&descSize=15" alt="Banner Josiane Gonçalves" />
+<img src="./assets/banner.svg" width="100%" alt="Josy Gonçalves — Software Engineer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3400&pause=850&color=38BDF8&center=true&vCenter=true&width=780&lines=Desenvolvedora+de+Software+%7C+React+%E2%80%A2+TypeScript;Front-End+em+evolu%C3%A7%C3%A3o+para+Full+Stack;Node.js+%E2%80%A2+NestJS+%E2%80%A2+Prisma+%E2%80%A2+PostgreSQL;Projetos+autorais%2C+regras+de+neg%C3%B3cio+e+documenta%C3%A7%C3%A3o)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=1200&color=A3E635&center=true&vCenter=true&width=760&height=36&lines=Problemas+reais+%E2%86%92+software+confi%C3%A1vel;Requisitos+%E2%80%A2+Arquitetura+%E2%80%A2+Testes+%E2%80%A2+Entrega;Da+Engenharia+Cl%C3%ADnica+para+a+Engenharia+de+Software)](https://github.com/Josiane-Goncalves)
 
 </div>
 
 ---
+
+## 👾 Sobre mim
 
 <table>
-  <tr>
-    <td width="58%" valign="top">
+<tr>
+<td width="60%" valign="top">
 
-## 👩‍💻 Sobre mim
+```ts
+const josy = {
+  role: "Software Engineer",
+  location: "Uberlândia, MG 🇧🇷",
+  education: "Análise e Desenvolvimento de Sistemas",
+  certification: "AWS Certified Cloud Practitioner",
 
-Sou **Desenvolvedora de Software**, formada em **Análise e Desenvolvimento de Sistemas**, com experiência prática na criação de aplicações web utilizando **React, TypeScript e JavaScript**.
+  background: [
+    "Engenharia Clínica",
+    "Enfermagem em ambientes críticos",
+  ],
 
-Em meus projetos, atuo com análise de requisitos, regras de negócio, documentação técnica, organização, modelagem de dados e desenvolvimento de back-end com **Node.js, NestJS, Prisma ORM e PostgreSQL**.
+  building: [
+    "Aplicações full stack com regras de negócio reais",
+    "Sistemas fáceis de manter, testar e evoluir",
+  ],
 
-Minha trajetória profissional na saúde e na Engenharia Clínica fortaleceu habilidades que aplico na tecnologia: entender usuários, organizar processos, analisar falhas e resolver problemas com responsabilidade.
+  learning: ["Java", "AWS Solutions Architect"],
 
-- 🚀 Foco atual: **React, TypeScript, Node.js e NestJS**
-- 🗄️ Banco de dados: **PostgreSQL e Prisma ORM**
-- ☁️ Certificação: **AWS Certified Cloud Practitioner**
-- 🎓 Formação: **Análise e Desenvolvimento de Sistemas**
-- 🩺 Experiência profissional: **Engenharia Clínica e saúde**
-- 🎯 Buscando: **oportunidades em desenvolvimento, sistemas e suporte a aplicações**
+  principles: [
+    "Validar tudo no backend",
+    "Testes antes de confiar",
+    "Entregas pequenas e verificáveis",
+  ],
+};
+```
 
-    </td>
-    <td width="42%" align="center" valign="middle">
+</td>
+<td width="40%" align="center" valign="middle">
 
-<img height="210" src="https://64.media.tumblr.com/2e1b0647ee522b261dc3c87ff194472e/378df6548b6b776e-65/s400x600/7c7441a69cd1f660ea702e2930c1cd624c46c899.gifv" alt="Animação geek" />
+<img src="https://avatars.githubusercontent.com/u/136193498?v=4" width="230" alt="Josy em pixel art" />
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josianecgoncalves/)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Josiane-Goncalves)
+<sub><code>&gt; player_1 ready_</code></sub>
 
-  </tr>
+</td>
+</tr>
 </table>
 
+Passei anos lidando com equipamentos médicos, protocolos e processos onde um erro custa caro. Hoje levo esse olhar para o software: entender o problema antes de escrever código, proteger a integridade dos dados e entregar algo que outra pessoa consiga manter.
+
 ---
 
-## 🛠️ Hard Skills
+## 📡 Conecte-se
 
 <div align="center">
 
-### Front-End
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Vite e Tailwind" />
-
-<br /><br />
-
-### Back-End e banco de dados
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres" alt="Node.js, NestJS, Prisma ORM e PostgreSQL" />
-
-<br /><br />
-
-### Ferramentas e fundamentos
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,docker,jest,linux,vercel,figma,aws" alt="Git, GitHub, VSCode, NPM, Docker, Jest, Linux, Vercel, Figma e AWS" />
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0b1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/josianecg/)
+[![Email](https://img.shields.io/badge/EMAIL-0b1220?style=for-the-badge&logo=gmail&logoColor=A3E635)](mailto:josypropy@gmail.com)
+[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-0b1220?style=for-the-badge&logo=vercel&logoColor=white)](https://josiane-goncalves-portfolio.vercel.app/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-0b1220?style=for-the-badge&logo=instagram&logoColor=E1306C)](https://www.instagram.com/josyc.goncalves/)
 
 </div>
 
-<br />
-
-| Área | Tecnologias e práticas |
-|---|---|
-| **Front-End** | HTML5, CSS3, JavaScript, TypeScript, React, Vite, Tailwind CSS |
-| **Back-End em desenvolvimento** | Node.js, NestJS, Prisma ORM, PostgreSQL, Zod e APIs REST |
-| **Engenharia de software** | Git, GitHub, npm workspaces, monorepo, Jest, ESLint e documentação técnica |
-| **Infraestrutura** | Docker Compose, Linux e Vercel |
-| **Análise de sistemas** | Análise de requisitos, regras de negócio, modelagem de dados e validações |
-| **Cloud** | AWS Certified Cloud Practitioner |
-
 ---
 
-## 🌱 Soft Skills
+## 🛠️ Stack
 
 <div align="center">
 
-![Comunicação](https://img.shields.io/badge/Comunica%C3%A7%C3%A3o%20clara-0f172a?style=for-the-badge)
-![Organização](https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-0f172a?style=for-the-badge)
-![Resolução de Problemas](https://img.shields.io/badge/Resolu%C3%A7%C3%A3o%20de%20problemas-0f172a?style=for-the-badge)
-![Atenção aos Detalhes](https://img.shields.io/badge/Aten%C3%A7%C3%A3o%20aos%20detalhes-0f172a?style=for-the-badge)
-![Empatia](https://img.shields.io/badge/Empatia-0f172a?style=for-the-badge)
-![Aprendizado Contínuo](https://img.shields.io/badge/Aprendizado%20cont%C3%ADnuo-0f172a?style=for-the-badge)
+**Linguagens**<br />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML, CSS" />
+
+**Frontend**<br />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="React, Vite, Tailwind CSS" />
+
+**Backend e dados**<br />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres&theme=dark" alt="Node.js, NestJS, Prisma, PostgreSQL" />
+
+**Qualidade, infra e ferramentas**<br />
+<img src="https://skillicons.dev/icons?i=jest,vitest,docker,aws,linux,git,github,vercel&theme=dark" alt="Jest, Vitest, Docker, AWS, Linux, Git, GitHub, Vercel" />
+
+**Em evolução**<br />
+<img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" />
 
 </div>
 
-- Comunicação com pessoas de diferentes perfis
-- Responsabilidade em ambientes de pressão
-- Atenção aos detalhes e segurança no processo
-- Empatia para entender necessidades reais dos usuários
-- Capacidade de aprender, testar, corrigir e evoluir
-- Organização para transformar ideias em entregas
+---
+
+## 🗂️ Projetos
+
+| Projeto | O que é | Destaques de engenharia |
+|---|---|---|
+| **[MedAsset](https://github.com/Josiane-Goncalves/medasset)** | Gestão de equipamentos médico-hospitalares | React + NestJS + Prisma + PostgreSQL · camadas controller → service → repository · regras de unicidade e erros de domínio · testes unitários, de integração e HTTP |
+| **[Portfólio](https://github.com/Josiane-Goncalves/josiane-goncalves-portfolio)** | Portfólio interativo em estilo HUD | React + TypeScript + Tailwind · i18n PT/EN · componentes testados com Vitest e Testing Library |
+| **[Nova Tech](https://github.com/Josiane-Goncalves/nova-tech-aws-architecture)** | Arquitetura AWS para e-commerce | CloudFront + S3 com OAC · serverless com API Gateway, Lambda e DynamoDB · estimativa de custos |
 
 ---
 
-## 🐍 Contribuições em movimento
+## 🐍 Atividade
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake.svg" />
-  <img alt="Animação da cobrinha com as contribuições do GitHub" src="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribuições do GitHub sendo comidas por uma cobrinha" src="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
@@ -116,8 +120,6 @@ Minha trajetória profissional na saúde e na Engenharia Clínica fortaleceu hab
 
 <div align="center">
 
-### Em construção, mas em movimento. 🚀
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:22c55e,50:0ea5e9,100:0f172a&section=footer" alt="Footer" />
+<sub><code>// understand → build → test → ship → repeat</code></sub>
 
 </div>
