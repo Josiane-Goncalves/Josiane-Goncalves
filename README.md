@@ -31,7 +31,8 @@ const josy = {
     "Sistemas fáceis de manter, testar e evoluir",
   ],
 
-  learning: ["Java", "AWS Solutions Architect"],
+  levelingUp: ["TypeScript", "NestJS", "PostgreSQL", "Testes e arquitetura"],
+  next: "Pós em Engenharia de Software com IA aplicada",
 
   principles: [
     "Validar tudo no backend",
@@ -54,7 +55,8 @@ const josy = {
 </tr>
 </table>
 
-Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali que sistema bom é aquele em que a equipe confia sem pensar duas vezes, e é esse tipo de software que eu gosto de construir.
+Passei anos lidando com equipamentos médicos, protocolos e processos onde um erro custa caro. Hoje levo esse olhar para o software: entender o problema antes de escrever código, proteger a integridade dos dados e entregar algo que outra pessoa consiga manter.
+
 ---
 
 ## 📡 Conecte-se
@@ -85,9 +87,6 @@ Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali 
 
 **Qualidade, infra e ferramentas**<br />
 <img src="https://skillicons.dev/icons?i=jest,vitest,docker,aws,linux,git,github,vercel&theme=dark" alt="Jest, Vitest, Docker, AWS, Linux, Git, GitHub, Vercel" />
-
-**Em evolução**<br />
-<img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" />
 
 </div>
 
