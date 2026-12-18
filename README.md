@@ -45,7 +45,7 @@ const josy = {
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="https://avatars.githubusercontent.com/u/136193498?v=4" width="230" alt="Josy em pixel art" />
+<img src="./assets/avatar.jpg" width="260" alt="Josy em pixel art com notebook, estetoscópio e seu gato preto" />
 
 <br />
 
