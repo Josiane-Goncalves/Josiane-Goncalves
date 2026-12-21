@@ -49,7 +49,7 @@ const josy = {
 
 <br />
 
-<sub><code>&gt; player_1 ready_</code></sub>
+<img src="./assets/status.svg" width="280" alt="Terminal: josy, full stack developer, open to work, stack React, NestJS e PostgreSQL" />
 
 </td>
 </tr>
@@ -106,11 +106,7 @@ Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribuições do GitHub sendo comidas por uma cobrinha" src="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/Josiane-Goncalves/Josiane-Goncalves/output/snake-night.svg" width="100%" alt="Contribuições do GitHub sendo percorridas por uma cobrinha" />
 
 </div>
 
@@ -118,6 +114,6 @@ Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali 
 
 <div align="center">
 
-<sub><code>// understand → build → test → ship → repeat</code></sub>
+<img src="./assets/footer.svg" width="100%" alt="understand → build → test → ship → repeat" />
 
 </div>
