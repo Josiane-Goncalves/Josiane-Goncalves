@@ -1,35 +1,40 @@
-name: Generate GitHub contribution snake
 
+name: Generate GitHub contribution snake
+ 
 on:
   schedule:
     # Executa todos os dias às 00:00 UTC
     - cron: "0 0 * * *"
-
+ 
   # Permite executar manualmente pela aba Actions do GitHub
   workflow_dispatch:
-
+ 
   # Executa também quando houver push na branch main
   push:
     branches:
       - main
-
+ 
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
+ 
     permissions:
       contents: write
-
+ 
     steps:
       - name: Generate snake animation
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
+            dist/snake-night.svg?color_snake=#a3e635&color_dots=#14233a,#134e4a,#0f766e,#14b8a6,#5eead4
+ 
+      # Pinta o fundo azul-noite do banner atrás da grade de contribuições
+      - name: Add night background
+        run: |
+          perl -0pi -e 's/(<svg[^>]*?viewBox="(\S+) (\S+) (\S+) (\S+)"[^>]*>)/$1<defs><linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1424"\/><stop offset="1" stop-color="#12304a"\/><\/linearGradient><\/defs><rect x="$2" y="$3" width="$4" height="$5" rx="14" fill="url(#nb)"\/>/' dist/snake-night.svg
+ 
       - name: Push snake animation to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
