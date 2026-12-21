@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Josy Gonçalves — Software Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Josiane Gonçalves — Full Stack Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=1200&color=A3E635&center=true&vCenter=true&width=760&height=36&lines=Problemas+reais+%E2%86%92+software+confi%C3%A1vel;Requisitos+%E2%80%A2+Arquitetura+%E2%80%A2+Testes+%E2%80%A2+Entrega;Da+Engenharia+Cl%C3%ADnica+para+a+Engenharia+de+Software)](https://github.com/Josiane-Goncalves)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=18&duration=3200&pause=1200&color=5EEAD4&center=true&vCenter=true&width=760&height=36&lines=Problemas+reais+%E2%86%92+software+confi%C3%A1vel;Requisitos+%E2%80%A2+Arquitetura+%E2%80%A2+Testes+%E2%80%A2+Entrega;Da+Engenharia+Cl%C3%ADnica+para+o+desenvolvimento+de+software)](https://github.com/Josiane-Goncalves)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ```ts
 const josy = {
-  role: "Software Engineer",
+  role: "Full Stack Developer",
   location: "Uberlândia, MG 🇧🇷",
   education: "Análise e Desenvolvimento de Sistemas",
   certification: "AWS Certified Cloud Practitioner",
@@ -45,7 +45,7 @@ const josy = {
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="./assets/Gemini_Generated_Image_98e94a686f4c01ba.jpeg" width="260" alt="Josy em pixel art com notebook, estetoscópio e seu gato preto" />
+<img src="./assets/avatar.jpg" width="260" alt="Ilustração da Josy com notebook, estetoscópio e seu gato preto" />
 
 <br />
 
@@ -63,8 +63,8 @@ Antes do código, eu cuidava de pessoas e de equipamentos médicos. Aprendi ali 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0b1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/josianecg/)
-[![Email](https://img.shields.io/badge/EMAIL-0b1220?style=for-the-badge&logo=gmail&logoColor=A3E635)](mailto:josypropy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0b1220?style=for-the-badge&logo=linkedin&logoColor=5EEAD4)](https://www.linkedin.com/in/josianecg/)
+[![Email](https://img.shields.io/badge/EMAIL-0b1220?style=for-the-badge&logo=gmail&logoColor=5EEAD4)](mailto:josypropy@gmail.com)
 [![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-0b1220?style=for-the-badge&logo=vercel&logoColor=white)](https://josiane-goncalves-portfolio.vercel.app/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-0b1220?style=for-the-badge&logo=instagram&logoColor=E1306C)](https://www.instagram.com/josyc.goncalves/)
 
